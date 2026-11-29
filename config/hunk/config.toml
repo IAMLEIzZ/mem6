@@ -1,0 +1,20 @@
+# 与 kitty 当前主题保持一致（Catppuccin Macchiato）
+theme = "catppuccin-mocha"
+
+# kitty 是半透明背景（background_opacity 0.5），让 hunk 透出终端背景
+transparent_background = true
+
+# 快捷键重映射：b/n 切换上一个/下一个文件（默认是 , 和 .）
+# 注意：[keybindings] 特性尚未随正式版发布（0.17.x 会忽略此表），升级 hunk 后生效
+mode = "split"
+line_numbers = true
+wrap_lines = true
+hunk_headers = false
+menu_bar = true
+agent_notes = false
+copy_decorations = false
+cursor_line = "row"
+
+[keybindings]
+"hunk.review.previousFile" = "b"
+"hunk.review.nextFile" = "n"

@@ -1,0 +1,16 @@
+# macOS & editor temp files
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Runtime state & auto backups
+config/karabiner/automatic_backups/
+config/hunk/state.json
+config/kitty/*.bak
+config/kitty/backup-*/
+
+# Local / secret overrides
+*.local
+.env
+*.secret

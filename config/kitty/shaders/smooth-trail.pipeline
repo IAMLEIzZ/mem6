@@ -1,0 +1,7 @@
+startgroup
+    animation_start cursor-trail-move
+    animation_stop cursor-trail-stop
+    animation_step 8
+    var bool CONNECTED true
+    shaders cursor-trail-motion-blur
+endgroup
