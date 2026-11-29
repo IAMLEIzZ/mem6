@@ -191,3 +191,5 @@ alias codex='codex --approve-for-me'
 export PATH="$HOME/.local/bin:$PATH"
 
 [ -r "$HOME/.config/antigravity/env" ] && source "$HOME/.config/antigravity/env"
+
+eval "$(mise activate zsh)"
