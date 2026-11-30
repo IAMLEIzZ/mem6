@@ -48,7 +48,8 @@ link_item "config/karabiner" "$HOME/.config/karabiner"
 link_item "config/hunk"      "$HOME/.config/hunk"
 
 # ~/*
-link_item "zsh/.zshrc"       "$HOME/.zshrc"
-link_item "zsh/.zprofile"    "$HOME/.zprofile"
-link_item "zsh/.zshenv"      "$HOME/.zshenv"
-link_item "zsh/.p10k.zsh"    "$HOME/.p10k.zsh"
+link_item "zsh/.zshrc"                "$HOME/.zshrc"
+link_item "zsh/.zprofile"             "$HOME/.zprofile"
+link_item "zsh/.zshenv"               "$HOME/.zshenv"
+link_item "zsh/.p10k.zsh"             "$HOME/.p10k.zsh"
+link_item "aerospace/.aerospace.toml" "$HOME/.aerospace.toml"
