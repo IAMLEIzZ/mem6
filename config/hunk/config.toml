@@ -1,7 +1,7 @@
-# 与 kitty 当前主题保持一致（Catppuccin Macchiato）
+# 与 kitty 深色主题保持一致（Catppuccin Mocha）
 theme = "catppuccin-mocha"
 
-# kitty 是半透明背景（background_opacity 0.5），让 hunk 透出终端背景
+# kitty 是半透明背景（background_opacity 0.7），让 hunk 透出终端背景
 transparent_background = true
 
 # 快捷键重映射：b/n 切换上一个/下一个文件（默认是 , 和 .）
